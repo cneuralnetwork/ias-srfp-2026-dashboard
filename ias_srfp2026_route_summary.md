@@ -2,7 +2,7 @@
 
 Source page: https://webjapps.ias.ac.in/fellowship2026/lists/result1.jsp
 
-Site data version: 2026-12-07
+Site data version: 2026-12-10
 
 ## Frontend Route
 
@@ -34,7 +34,7 @@ Conclusion: the candidate records are backend/server-rendered, not present as fr
 | --- | --- | --- | --- |
 | Che | Chemistry | 123 selected candidates | 2026-11-20 |
 | Eps | Earth and Planetary Sciences | 42 selected candidates | 2026-11-25 |
-| Eng | Engineering including Computer Sciences | 265 selected candidates | 2026-11-20 |
+| Eng | Engineering including Computer Sciences | 265 selected candidates | 2026-12-10 |
 | Lif | Life Sciences | 261 selected candidates | 2026-12-07 |
 | Mat | Mathematics | 52 selected candidates | 2026-10-23 |
 | Phy | Physics | 111 selected candidates | 2026-11-20 |
